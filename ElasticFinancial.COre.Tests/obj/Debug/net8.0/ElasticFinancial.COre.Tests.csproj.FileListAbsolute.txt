@@ -1,0 +1,7 @@
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_ElasticFinancial.COre.Tests
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_ElasticFinancial.COre.Tests
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\obj\Debug\net8.0\ElasticFinancial.COre.Tests.csproj.AssemblyReference.cache
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\obj\Debug\net8.0\ElasticFinancial.COre.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\obj\Debug\net8.0\ElasticFinancial.COre.Tests.AssemblyInfoInputs.cache
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\obj\Debug\net8.0\ElasticFinancial.COre.Tests.AssemblyInfo.cs
+D:\AI轨迹\Trae\2025-10-3\ElasticFinanSystem\sourcecode\ElasticFinancial.Core\ElasticFinancial.Core\ElasticFinancial.COre.Tests\obj\Debug\net8.0\ElasticFinancial.COre.Tests.csproj.CoreCompileInputs.cache

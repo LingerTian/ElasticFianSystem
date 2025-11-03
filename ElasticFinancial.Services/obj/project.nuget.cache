@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "sTmB6HXVuOc=",
+  "success": true,
+  "projectFilePath": "D:\\AI轨迹\\Trae\\2025-11-3\\ElasticFinanSystem\\sourcecode\\ElasticFinancial.Core\\ElasticFinancial.Core\\ElasticFinancial.Services\\ElasticFinancial.Services.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dell\\.nuget\\packages\\polly.core\\8.6.4\\polly.core.8.6.4.nupkg.sha512",
+    "C:\\Users\\Dell\\.nuget\\packages\\system.io.pipelines\\9.0.10\\system.io.pipelines.9.0.10.nupkg.sha512",
+    "C:\\Users\\Dell\\.nuget\\packages\\system.text.encodings.web\\9.0.10\\system.text.encodings.web.9.0.10.nupkg.sha512",
+    "C:\\Users\\Dell\\.nuget\\packages\\system.text.json\\9.0.10\\system.text.json.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
